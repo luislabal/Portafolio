@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ULTRAFOLIO</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="hurt"></div><div id="cross"></div>
+  <div class="pn" id="kills">PROYECTOS 0/0</div>
+  <div class="pn" id="rank"><b id="rl">D</b><div class="bar"><u id="rb"></u></div></div>
+  <div id="feed"></div>
+  <div class="pn" id="hp"><span>VIDA</span><b id="hpn">100</b><div class="bar"><u id="hpb"></u></div><div id="stam"><u></u><u></u><u></u></div></div>
+  <div class="pn" id="boss"><span>GITHUB</span><div class="bar"><u id="bossb"></u></div></div>
+  <div class="pn" id="wp"></div>
+  <div id="codex"></div>
+</div>
+
+<div class="ov" id="menu" style="display:flex">
+  <h1>ULTRAFOLIO</h1>
+  <h2>SELECCIONA UN NIVEL</h2>
+  <div id="msg"></div>
+  <div id="lv"></div>
+  <button class="btn" id="retry" style="display:none">REINTENTAR</button>
+</div>
+<div class="ov" id="pause"><h1 id="ptitle">PAUSA</h1><div id="reg"></div><div class="bts"><button class="btn" id="resume">CONTINUAR</button><button class="btn" id="chg">MENÚ DE NIVELES</button></div></div>
+<div class="ov" id="dead"><h1>HAS MUERTO</h1><button class="btn" id="resp">REAPARECER</button></div>
+
+<script src="js/base.js"></script>
+<script src="js/world.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/boss.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
